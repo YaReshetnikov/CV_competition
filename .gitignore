@@ -216,3 +216,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# datasets
+train/
+test/
+sample_data/
+*.zip
+sample_submission.csv
+
+# model weights
+*.pt
+*.pth
+*.onnx
+
+# training runs
+runs/
+runs_solution/
+wandb/
+
+# submissions and generated files
+submission*.csv
+*.cache
+
+# notebook/python cache
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
